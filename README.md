@@ -1,5 +1,7 @@
 # Virtue of Madness: downloads
 
+![The farm at golden hour: a field of summer crops in every stage of growth, the farmhouse, the pond and lamp-lit paths](screenshots/farm-golden-hour.png)
+
 Beta builds of **Virtue of Madness**, a cosy farming game with mining, fishing, wild lands to explore, a story with a twist, and a card game at the village inn.
 
 ## Download and play (Windows)
