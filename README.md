@@ -4,6 +4,12 @@
 
 Beta builds of **Virtue of Madness**, a cosy farming game with mining, fishing, wild lands to explore, a story with a twist, and a card game at the village inn.
 
+## The card table: Six Feet Twice
+
+![Six Feet Twice at the inn's card table: Madam Alarma rings her bells at the Squeaky Gate against Sir Tinpot and Scruffy Ruff](screenshots/card-table.png)
+
+Sit down at the table in the Wicker & Lantern to play **Six Feet Twice**, a roguelike deckbuilder about an undertaker and the dead who want a word. Pick one of four heroes, play a living deck above ground and a ghost deck below, and dig sixteen levels down to Hades. Farm time stands still while you play, and your wins send keepsakes home to the farm. Try a daily challenge, an endless run, or the Lantern Festival tournament each spring.
+
 ## Download and play (Windows)
 
 1. Open the **[latest release](../../releases/latest)** and download `Virtue-of-Madness-<version>-windows-x64.zip` (about 1.3 GB).
